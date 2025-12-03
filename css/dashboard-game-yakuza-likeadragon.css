@@ -1,0 +1,146 @@
+ ul li{
+      list-style: none;
+      display: inline;
+    }
+
+    body{
+      font-family: Arial, Helvetica, sans-serif;
+    }
+      ul .plus{
+         margin: 5px;
+        }
+     .input ::placeholder{
+      color: red;
+     }
+     ul li a{
+      text-decoration: none;
+      color:black;
+     }
+     
+
+
+     ul li a:hover{
+      color:#F90141;
+      transition: all 0.3s ease-in-out;
+     }
+     .garispenengah{
+      font-size:30px;
+      margin-left:30px;
+      height:40px;
+     }
+     .namakeempat{
+      margin-left:30px;
+      font-size:30px;
+      height:40px;
+     }
+    
+     .tentang li:hover{
+      transition: all 0.3s ease-in-out;
+      text-decoration:none;
+      color:#F90141;
+     }
+     
+
+     .dashboard p a{
+      text-decoration: none;
+      color: black;
+     }
+
+     .dashboard p a:hover{
+      transition: all 0.3s ease-in-out;
+      color: #F90141;
+      text-decoration: none; 
+     }
+
+     .settings p a{
+      text-decoration: none;
+      color: black;
+     }
+
+     .settings p a:hover{
+      color: #F90141;
+      text-decoration: underline;
+     }
+
+
+/* Css baru (Navbar) */
+.firstname {
+  font-family: "Caveat";
+  color: black;
+  font-weight: 700;
+  font-size: 25px;
+  padding-left: 5px;
+  height:40px;
+}
+
+.lastname {
+  font-family: "Caveat";
+  color: red;
+  font-weight: 700px;
+  font-size: 25px;
+  height:40px;
+}
+.namaketiga {
+  font-family: "Caveat";
+  color: black;
+  font-weight: 700;
+  font-size: 25px;
+  padding-left: 3px;
+  margin-right:-0px;
+  height:40px;
+} 
+
+input::placeholder{
+    font-size:18px;
+    font-family:arial;
+}
+
+.gamestore p:hover{
+  transition: all 0.3s ease-in-out;
+  text-decoration:none;
+  color: #F90141;
+}
+
+.collection p:hover{
+  transition: all 0.3s ease-in-out;
+  text-decoration:none;
+  color: #F90141;
+}
+
+
+
+.wallet ul li{
+  list-style:none;
+}
+
+.plus{
+  margin-top:-10px;
+}
+
+#jdl{
+  margin-top:130px;
+}
+.content ul li{
+  margin-left:8px;
+}
+.content ul li p{
+  text-decoration:underline;
+}
+
+.main{
+  margin:30px;
+  border: none; 
+}
+
+#side{
+  border:none;
+}
+.content{
+  margin:50px;
+}
+
+
+
+
+
+/* Akhir Css */

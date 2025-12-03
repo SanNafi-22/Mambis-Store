@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500&display=swap');
+
+.about {
+    padding: 2rem 7% 1.4rem;
+}
+
+.about h2 {
+    text-align: center;
+    font-size: 2.6rem;
+    font-family: 'Caveat', sans-serif;
+    margin-bottom: 3rem;
+}
+
+.about h2 span {
+    color: red;
+}
+
+body {
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+

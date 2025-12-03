@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/navbar.css">
+     <link rel="stylesheet" href="css/Coba Project UAS 2.css">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=DotGothic16&family=Megrim&family=Orbitron&family=Satisfy&display=swap" rel="stylesheet">
+     <link rel="shortcut icon" href="img/S5-modified.png">
+     <title>Profile</title>
+  </head>
+  <style>
+    .gamestore p a{
+  text-decoration: none;
+  color: black;
+}
+
+.gamestore p a:hover {
+  color: #f90141;
+  transition: all 0.3s ease-in-out;
+}
+  </style>
+  <body>
+     <!-- Contoh navbar -->
+     <div class="bar fixed-top">
+        <nav class="navbar navbar-light bg-white">
+             <div class="container-fluid">
+               <a class="tentang navbar-brand me-0" style="position: fixed-start; display: flex;" href="About.html">
+                 <li class="firstname mt-1" style="list-style: none; pointer-events: none;">MaM</li>
+                 <li class="lastname mt-1" style="list-style: none;  pointer-events: none;">Bis</li>
+                 <li class="namaketiga mt-1" style="list-style: none;  pointer-events: none;">Store</li>
+                 <li class="garispenengah" style="list-style: none;  pointer-events: none;"> | </li>
+                 <li class="namakeempat d-inline"  style="list-style: none;">About</li>
+                </a>
+  
+              
+           <!-- Searcbar -->
+           <div class="input-group " style="width: 40%; position: fixed-start; display: flex;">
+             <input type="text" style="border-radius: 10px; height: 45px; border: 1px solid rgba(0, 0, 0, 0.500);" class=" input form-control" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-sm" placeholder="Search Games...">
+           </div>
+           <!-- Akhir Searchbar -->
+  
+           <!-- Wallet -->
+        <div class="persatuan " style="display: flex;">
+           <div class="wallet rounded-3 me-4" style=" position: fixed-end; background-color: #E9E9E9; width: 180px; height: auto;">
+           <ul class="p-0 m-1">
+             <li style="font-size: 13px; color: rgba(0, 0, 0, 0.500);" class="text-start fw-bolder ms-1">Saldo Wallet</li>
+             <li class="plus float-end"><a href="Topup.html"><svg xmlns="http://www.w3.org/2000/svg" class="me-2 mt-0" style= "background-color: #F90141; border-radius:7px;" height="26" width="26" viewBox="0 0 448 512" ><!--!Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path fill="#ffffff" d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32V224H48c-17.7 0-32 14.3-32 32s14.3 32 32 32H192V432c0 17.7 14.3 32 32 32s32-14.3 32-32V288H400c17.7 0 32-14.3 32-32s-14.3-32-32-32H256V80z"/></svg></a></li>
+             <li style="font-size: 13px;font-weight:bold; margin-top: -5px;" class="d-block ms-1">Rp500.000</li>
+           </ul>
+           </div>
+           <!-- Akhir Wallet -->
+  
+           <!-- Profil -->
+           <div class="profil " style="position: fixed-end;">
+             <svg xmlns="http://www.w3.org/2000/svg" height="42" width="42" viewBox="0 0 512 512"><!--!Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path fill="#000000" d="M399 384.2C376.9 345.8 335.4 320 288 320H224c-47.4 0-88.9 25.8-111 64.2c35.2 39.2 86.2 63.8 143 63.8s107.8-24.7 143-63.8zM0 256a256 256 0 1 1 512 0A256 256 0 1 1 0 256zm256 16a72 72 0 1 0 0-144 72 72 0 1 0 0 144z"/></svg>          
+           </div>
+            <!-- Akhir profil -->
+           </div>
+        </div>
+       <!-- navbar bawah  -->
+       <div class="navbarbawah d-inline ms-3 mt-3">
+         <!-- Dashboard -->
+          <div class="dashboard d-inline">
+            <p class="d-inline align-middle me-1"><svg xmlns="http://www.w3.org/2000/svg" class="align-top" height="16" width="18" viewBox="0 0 576 512"><!--!Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path d="M575.8 255.5c0 18-15 32.1-32 32.1h-32l.7 160.2c0 2.7-.2 5.4-.5 8.1V472c0 22.1-17.9 40-40 40H456c-1.1 0-2.2 0-3.3-.1c-1.4 .1-2.8 .1-4.2 .1H416 392c-22.1 0-40-17.9-40-40V448 384c0-17.7-14.3-32-32-32H256c-17.7 0-32 14.3-32 32v64 24c0 22.1-17.9 40-40 40H160 128.1c-1.5 0-3-.1-4.5-.2c-1.2 .1-2.4 .2-3.6 .2H104c-22.1 0-40-17.9-40-40V360c0-.9 0-1.9 .1-2.8V287.6H32c-18 0-32-14-32-32.1c0-9 3-17 10-24L266.4 8c7-7 15-8 22-8s15 2 21 7L564.8 231.5c8 7 12 15 11 24z"/></svg></p>
+            <p class="d-inline align-top"><a href="Dashboard Utama.html">Dashboard</a></p>
+          </div>
+          <!-- Akhir dashboard -->
+  
+          <!-- Gamestore -->
+          <div class="gamestore d-inline ms-5">
+            <p class="d-inline align-middle me-1"><svg xmlns="http://www.w3.org/2000/svg" class="align-top" height="16" width="14" viewBox="0 0 448 512"><!--!Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path d="M160 112c0-35.3 28.7-64 64-64s64 28.7 64 64v48H160V112zm-48 48H48c-26.5 0-48 21.5-48 48V416c0 53 43 96 96 96H352c53 0 96-43 96-96V208c0-26.5-21.5-48-48-48H336V112C336 50.1 285.9 0 224 0S112 50.1 112 112v48zm24 48a24 24 0 1 1 0 48 24 24 0 1 1 0-48zm152 24a24 24 0 1 1 48 0 24 24 0 1 1 -48 0z"/></svg></p>
+            <p class="d-inline align-top"><a href="store.html">Gamestore</a></p>
+          </div>
+          <!-- Akhir Gamestore -->
+  
+          <!-- Your Collection -->
+          <div class="collection d-inline ms-5">
+            <p class="d-inline align-middle me-1"><svg xmlns="http://www.w3.org/2000/svg" class="align-top" height="16" width="16" viewBox="0 0 512 512"><!--!Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path d="M64 480H448c35.3 0 64-28.7 64-64V160c0-35.3-28.7-64-64-64H288c-10.1 0-19.6-4.7-25.6-12.8L243.2 57.6C231.1 41.5 212.1 32 192 32H64C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64z"/></svg></p>
+            <div class="btn-group d-inline align-top">
+              <button class="btn btn-white btn-sm dropdown-toggle align-top p-0" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+               <p class="d-inline">Your Collection</p>
+              </button>
+              <ul class="dropdown-menu">
+                <li class="d-block"><a href="dashboard-game/dashboard-game-skyrim5.html">Skyrim 5</a></li>
+                <li class="d-block"><a href="dashboard-game/dashboard-game-gta5.html">Grand Theft Auto 5</a></li>
+                <li class="d-block"><a href="dashboard-game/dashboard-game-ultraman3.html">Ultraman 3</a></li>
+              </ul>
+            </div>
+          </div>
+          <!-- Akhir Your Collection -->
+            
+         
+  
+        </div>
+      <!-- Akhir navbar bawah -->
+  
+        
+       </nav>
+        
+     </div>
+  <!-- Akhir navbar -->
+  
+
+  <div class="container_profile container-fluid" style="margin-top: 200px;">
+    <h3 style="font-family: 'caveat';">
+        Profile
+    </h3>
+    <div class="profile_head">
+        <div class="profile_img" style="border-radius: 20px;">
+            <img src="img/Zero.png" alt="" style="border-radius: 10px;">
+        </div>
+        <div class="profile_name">
+            <h2 class="fw-bolder" style="font-family: 'caveat';">Yuu P</h2>
+            <div class="profile_level">
+                <h5 class="level" style="font-weight:700;">
+                    Level
+                </h5>
+                <div class="profile_level_number" style="border: 2px solid;" >
+                    <h6 style="font-weight:700;">
+                        12
+                    </h6>
+                </div>
+            </div>
+           <div class="profile_ID">
+            <h6 class="fw-bolder" style="font-weight:700;">
+              ID : 67450725
+            </h6>
+           </div>
+        </div>
+
+        <div class="profile_edit ">
+          <a class="edit_profile" href="#"><span style="font-weight:700;">Edit Profile</span></a>
+        </div>
+    </div>
+    <div class="profile_content">
+      <div class="profile_list col-md-3">
+        <ul class="list_ul">
+          <li class="m-1"><a href="#" style="font-weight:700;">Friends</a></li>
+          <li class="m-1"><a href="#" style="font-weight:700;">Screenshots</a></li>
+          <li class="m-1"><a href="#" style="font-weight:700;">Videos</a></li>
+      </ul>
+      </div>
+      <div class="profile_list2 col-md-9">
+        <div class="list_group">
+          <a class="list-group-item list-group-item-action active" data-toggle="list"
+            href="#bio" style="font-weight:700;">Bio</a>
+          <a class="list-group-item list-group-item-action" data-toggle="list"
+            href="#comment" style="font-weight:700;">Comment</a>
+        </div>
+        
+          
+        </div>
+      </div>
+    </div>
+</div>
+
+
+
+
+
+ <!-- File Javascript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<!-- Akhir Javascript -->
+  </body>
+</html>

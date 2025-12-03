@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+     <link rel="stylesheet" href="../css/dashboard-game-little-nightmares3.css">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=DotGothic16&family=Megrim&family=Orbitron&family=Satisfy&display=swap" rel="stylesheet">
+     <link rel="shortcut icon" href="../img/S5-modified.png">
+     <title>Granblue Fantasy: Relink</title>
+  </head>
+  <style>
+    .gamestore p a{
+  text-decoration: none;
+  color: black;
+}
+
+.gamestore p a:hover {
+  color: #f90141;
+  transition: all 0.3s ease-in-out;
+}
+  </style>
+  <body>
+    <!-- Contoh navbar -->
+    <div class="bar fixed-top">
+      <nav class="navbar navbar-light bg-white">
+           <div class="container-fluid">
+             <a class="tentang navbar-brand me-0" style="position: fixed-start; display: flex;" href="../About.html">
+               <li class="firstname mt-1" style="list-style: none; pointer-events: none;">MaM</li>
+               <li class="lastname mt-1" style="list-style: none;  pointer-events: none;">Bis</li>
+               <li class="namaketiga mt-1" style="list-style: none;  pointer-events: none;">Store</li>
+               <li class="garispenengah" style="list-style: none;  pointer-events: none;"> | </li>
+               <li class="namakeempat d-inline"  style="list-style: none;">About</li>
+              </a>
+
+            
+         <!-- Searcbar -->
+         <div class="input-group " style="width: 40%; position: fixed-start; display: flex;">
+           <input type="text" style="border-radius: 10px; height: 45px; border: 1px solid rgba(0, 0, 0, 0.500);" class=" input form-control" aria-label="Sizing example input" aria-describedby="inputGroup-sizing-sm" placeholder="Search Games...">
+         </div>
+         <!-- Akhir Searchbar -->
+
+         <!-- Wallet -->
+      <div class="persatuan " style="display: flex;">
+         <div class="wallet rounded-3 me-4" style=" position: fixed-end; background-color: #E9E9E9; width: 180px; height: auto;">
+         <ul class="p-0 m-1">
+           <li style="font-size: 13px; color: rgba(0, 0, 0, 0.500);" class="text-start fw-bolder ms-1">Saldo Wallet</li>
+           <li class="plus float-end"><a href="../Topup.html"><svg xmlns="http://www.w3.org/2000/svg" class="me-2 mt-0" style= "background-color: #F90141; border-radius:7px;" height="26" width="26" viewBox="0 0 448 512" ><!--!Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path fill="#ffffff" d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32V224H48c-17.7 0-32 14.3-32 32s14.3 32 32 32H192V432c0 17.7 14.3 32 32 32s32-14.3 32-32V288H400c17.7 0 32-14.3 32-32s-14.3-32-32-32H256V80z"/></svg></a></li>
+           <li style="font-size: 13px;font-weight:bold; margin-top: -5px;" class="d-block ms-1">Rp500.000</li>
+         </ul>
+         </div>
+         <!-- Akhir Wallet -->
+
+         <!-- Profil -->
+         <div class="profil " style="position: fixed-end;">
+          <a href="../navbar+profile.html"><svg xmlns="http://www.w3.org/2000/svg" height="42" width="42" viewBox="0 0 512 512"><!--!Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path fill="#000000" d="M399 384.2C376.9 345.8 335.4 320 288 320H224c-47.4 0-88.9 25.8-111 64.2c35.2 39.2 86.2 63.8 143 63.8s107.8-24.7 143-63.8zM0 256a256 256 0 1 1 512 0A256 256 0 1 1 0 256zm256 16a72 72 0 1 0 0-144 72 72 0 1 0 0 144z"/></svg></a>
+         </div>
+          <!-- Akhir profil -->
+         </div>
+      </div>
+     <!-- navbar bawah  -->
+     <div class="navbarbawah d-inline ms-3 mt-3">
+       <!-- Dashboard -->
+        <div class="dashboard d-inline">
+          <p class="d-inline align-middle me-1"><svg xmlns="http://www.w3.org/2000/svg" class="align-top" height="16" width="18" viewBox="0 0 576 512"><!--!Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path d="M575.8 255.5c0 18-15 32.1-32 32.1h-32l.7 160.2c0 2.7-.2 5.4-.5 8.1V472c0 22.1-17.9 40-40 40H456c-1.1 0-2.2 0-3.3-.1c-1.4 .1-2.8 .1-4.2 .1H416 392c-22.1 0-40-17.9-40-40V448 384c0-17.7-14.3-32-32-32H256c-17.7 0-32 14.3-32 32v64 24c0 22.1-17.9 40-40 40H160 128.1c-1.5 0-3-.1-4.5-.2c-1.2 .1-2.4 .2-3.6 .2H104c-22.1 0-40-17.9-40-40V360c0-.9 0-1.9 .1-2.8V287.6H32c-18 0-32-14-32-32.1c0-9 3-17 10-24L266.4 8c7-7 15-8 22-8s15 2 21 7L564.8 231.5c8 7 12 15 11 24z"/></svg></p>
+          <p class="d-inline align-top"><a href="../Dashboard Utama.html">Dashboard</a></p>
+        </div>
+        <!-- Akhir dashboard -->
+
+        <!-- Gamestore -->
+        <div class="gamestore d-inline ms-5">
+          <p class="d-inline align-middle me-1"><svg xmlns="http://www.w3.org/2000/svg" class="align-top" height="16" width="14" viewBox="0 0 448 512"><!--!Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path d="M160 112c0-35.3 28.7-64 64-64s64 28.7 64 64v48H160V112zm-48 48H48c-26.5 0-48 21.5-48 48V416c0 53 43 96 96 96H352c53 0 96-43 96-96V208c0-26.5-21.5-48-48-48H336V112C336 50.1 285.9 0 224 0S112 50.1 112 112v48zm24 48a24 24 0 1 1 0 48 24 24 0 1 1 0-48zm152 24a24 24 0 1 1 48 0 24 24 0 1 1 -48 0z"/></svg></p>
+          <p class="d-inline align-top"><a href="../store.html">Gamestore</a></p>
+        </div>
+        <!-- Akhir Gamestore -->
+
+        <!-- Your Collection -->
+        <div class="collection d-inline ms-5">
+          <p class="d-inline align-middle me-1"><svg xmlns="http://www.w3.org/2000/svg" class="align-top" height="16" width="16" viewBox="0 0 512 512"><!--!Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path d="M64 480H448c35.3 0 64-28.7 64-64V160c0-35.3-28.7-64-64-64H288c-10.1 0-19.6-4.7-25.6-12.8L243.2 57.6C231.1 41.5 212.1 32 192 32H64C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64z"/></svg></p>
+          <div class="btn-group d-inline align-top">
+            <button class="btn btn-white btn-sm dropdown-toggle align-top p-0" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+             <p class="d-inline">Your Collection</p>
+            </button>
+            <ul class="dropdown-menu">
+              <li class="d-block"><a href="dashboard-game-skyrim5.html">Skyrim 5</a></li>
+              <li class="d-block"><a href="dashboard-game-gta5.html">Grand Theft Auto 5</a></li>
+              <li class="d-block"><a href="dashboard-game-ultraman3.html">Ultraman 3</a></li>
+            </ul>
+          </div>
+        </div>
+        <!-- Akhir Your Collection -->
+          
+       
+
+      </div>
+    <!-- Akhir navbar bawah -->
+
+      
+     </nav>
+      
+   </div>
+<!-- Akhir navbar -->
+
+<!-- About games -->
+<section id="games1" class="aboutgames d-inline " style="height: auto;" >
+  <div class="content " id="jdl">
+      <h1 class="fw-bolder ms-4"  style="color: #F90141;">Granblue Fantasy: Relink</h1>
+     <div class="rating">
+      <ul>
+       <p class="fs-5 d-inline align-middle" style="color: rgba(0, 0, 0, 0.500);">No user reviews</p>
+       <li>
+       <p class="fs-5 d-inline align-middle">Action</p>
+       </li>
+       <li>
+       <p class="fs-5 d-inline align-middle">Action RPG</p>
+       </li>
+       <li>
+        <p class="fs-5 d-inline align-middle">Fantasy</p>
+       </li>
+       <li>
+          <p class="fs-5 d-inline align-middle">Online Co-Op</p>
+         </li>
+      
+        </ul>
+         <div class="main mt-0"><!-- Awal main-->
+          <div class="card float-start" style="width: 38rem; height: autoo; border:none" id="main">
+            <img src="../img/grand-blue-fantasy.webp" class="card-img-top" alt="Granblue Fantasy: Relink" style="border-radius: 10px;">
+            <div class="card-body">
+                <h1 style="font-size: 35px;">About This Game</h1> <br>
+              <p class="card-text fs-5" style="font-family: Arial, Helvetica, sans-serif;">Story <br>
+                Granblue Fantasy takes place in the Sky Realm, a world where myriad islands float in a great blue expanse. Take your role as captain of a skyfaring crew, joined by a scrappy little dragon named Vyrn and a young girl with mysterious powers named Lyria. Together you sail with a colorful cast of crewmates, including kings and misfits alike, for Estalucia, a fabled island beyond the end of the skies.  <br><br>
+                
+                In the Zegagrande Skydom, islands are guarded by powerful creatures known as primal beasts and winds carry tales of a secretive organization known as the Church of Avia. Unveil a web of intrigue reaching far beyond the borders of Zegagrande and engage in a battle for the fate of the Sky Realm itself.<br><br>
+                
+                Gameplay  <br>
+                Engage in real-time combat with a party of four in this character action RPG—choose from a diverse roster of skyfarers, each with their own unique weapons, skills, and combat styles. Teamwork makes the dream work with party-based mechanics such as Link Attacks and Chain Bursts to help you crush foes in spectacular fashion. Tackle quests solo or with the help of others for up to 4-player co-op and take down treacherous foes to score rare loot to further enhance your gear. Every enemy and party formation has its own strengths and weaknesses—the key to victory lies in working out how these pieces fit together. <br><br>
+                
+                Fast-paced combat not your thing? Assist modes can provide accessibility for gamers of all skill levels. Toggle on Full Assist to have all actions performed automatically during battle! <br><br>
+                
+                The Sky Realm is rich in lore and history. Browse Lyria's journal at any point during the game to access a trove of writings on the world's peoples, places, and more. In addition to the wealth of side quests available, Fate Episodes allow you to delve into the backstories of each member of your crew!
+            </div>
+        </div>  <!-- Akhir Main -->
+
+          <div class="card float-end" style="width:30rem; height: auto;" id="side"> <!-- Awal Sidebar-->
+              <img src="../img/granblue-fantasy-relinks-endgame-feels-like-a-good-combo-of-co-op-rpg-action_feature.jpg" style="height: 260px; border-radius: 10px;" class="card-img-top" alt="Granblue Fantasy: Relink">
+              <div class="card-body">
+                <p class="card-text fs-5 fw-normal text-start p-0" style="font-family: Arial, Helvetica, sans-serif;" >A grand adventure in the skies awaits! Form a party of four from a diverse roster of skyfarers and slash—or shoot or hex—your way to victory against treacherous foes in this action RPG. Take on quests solo or with the help of others in up to 4-player co-op play!
+              </p> 
+              <p class="card-text fs-4 fw-bolder" style="font-family: Arial, Helvetica, sans-serif;">Coming Soon</p>
+              </div>          
+              <button type="button" class="fs-5" style="padding:5px;margin:10px;border-radius:8px; border:none;background-color: #F90141; color: white;">Pre-Register</button>
+              <button type="button" class="fs-5" style="padding:5px;margin:10px;border-radius:8px; border:1px solid #F90141;background-color: white; color: #F90141;"> Add to Collection</button>
+              <br>
+
+            <div class="description m-2 mt-0" >
+              <div class="pertama" style="margin-bottom: 10px;">
+                <p class="fs-5 d-inline ">Developer</p>
+                <p class="fs-5 float-end m-0">Cygames, Inc.</p>
+              </div>
+
+                  <div class="kedua" style="margin-bottom: 10px;">
+                    <p class="fs-5 d-inline ">Publisher</p>
+                    <p class="fs-5 float-end m-0">Cygames, Inc.</p>
+                  </div>
+                        
+                  <div class="ketiga" style="margin-bottom: 10px;">
+                    <p class="fs-5 d-inline ">Release Date</p>
+                    <p class="fs-5 float-end m-0">1 Feb 2024</p>
+                  </div>
+                 
+
+                  <div class="keempat" style="margin-bottom: 10px;">    
+              <p class="fs-5 d-inline">Platform</p>
+              <p class="float-end m-0">   
+                  <!-- Icon Playstation--> <svg xmlns="http://www.w3.org/2000/svg" height="16" width="18" viewBox="0 0 576 512"><!--!Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path d="M570.9 372.3c-11.3 14.2-38.8 24.3-38.8 24.3L327 470.2v-54.3l150.9-53.8c17.1-6.1 19.8-14.8 5.8-19.4-13.9-4.6-39.1-3.3-56.2 2.9L327 381.1v-56.4c23.2-7.8 47.1-13.6 75.7-16.8 40.9-4.5 90.9 .6 130.2 15.5 44.2 14 49.2 34.7 38 48.9zm-224.4-92.5v-139c0-16.3-3-31.3-18.3-35.6-11.7-3.8-19 7.1-19 23.4v347.9l-93.8-29.8V32c39.9 7.4 98 24.9 129.2 35.4C424.1 94.7 451 128.7 451 205.2c0 74.5-46 102.8-104.5 74.6zM43.2 410.2c-45.4-12.8-53-39.5-32.3-54.8 19.1-14.2 51.7-24.9 51.7-24.9l134.5-47.8v54.5l-96.8 34.6c-17.1 6.1-19.7 14.8-5.8 19.4 13.9 4.6 39.1 3.3 56.2-2.9l46.4-16.9v48.8c-51.6 9.3-101.4 7.3-153.9-10z"/></svg> <!-- Akhir icon Playstation--> 
+                  <!-- Icon Windows-->  <svg xmlns="http://www.w3.org/2000/svg" height="16" width="14" viewBox="0 0 448 512"><!--!Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path d="M0 93.7l183.6-25.3v177.4H0V93.7zm0 324.6l183.6 25.3V268.4H0v149.9zm203.8 28L448 480V268.4H203.8v177.9zm0-380.6v180.1H448V32L203.8 65.7z"/></svg>  <!-- Akhir  icon Windows--> 
+              </p>
+                  </div>
+           
+           
+            </div>
+          </div>
+                 
+          </div><!-- Akhir Sidebar -->
+
+         
+      </div>
+  </div>
+</section>
+<!-- Akhir about games -->
+
+
+
+
+
+
+ <!-- File Javascript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<!-- Akhir Javascript -->
+  </body>
+</html>
